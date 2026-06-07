@@ -1,0 +1,80 @@
+
+body {
+  background: blueviolet;
+  font-family: " sans-serif";
+  background-color: #d84998;
+}
+
+.container {
+  max-width: 700px;
+  color: #cf4949;
+}
+
+.card {
+  border: none;
+  border-radius: 16px;
+  background: #cf4949;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 35px rgba(99, 102, 241, 0.2);
+  color: #cf4949;
+}
+
+h3 {
+  font-weight: 700;
+  color: #4338ca;
+  margin-bottom: 20px;
+}
+
+.card h5 {
+  color: #6366f1;
+}
+
+.btn-primary {
+  background: linear-gradient(90deg, #6366f1, #8b5cf6);
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(90deg, #4f46e5, #7c3aed);
+  transform: scale(1.03);
+}
+
+.form-control {
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  padding: 10px;
+  transition: 0.2s;
+}
+
+.form-control:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 0.2rem rgba(99, 102, 241, 0.2);
+}
+
+
+.result-card {
+  background: linear-gradient(135deg, #f1edef, #f0f9ff);
+  border-left: 5px solid #6366f1;
+}
+
+
+.result-card p {
+  font-weight: 500;
+  color: #d84998;
+}
+
+
+i {
+  
+  color: #6366f1;
+  margin-right: 6px;
+}
+
